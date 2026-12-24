@@ -4,7 +4,7 @@ A responsive personal portfolio website for MD Kaif, showcasing education, skill
 
 ## Pages
 
-- `home.html` - Home page
+- `index.html` - Home page
 - `education.html` - Education and academic background
 - `skills.html` - Technical skills
 - `projects.html` - Project showcase
@@ -25,7 +25,7 @@ The site uses plain HTML, CSS, and JavaScript with no build step or external pac
 ## Run Locally
 
 1. Clone or download this repository.
-2. Open `home.html` in a browser.
+2. Open `index.html` in a browser.
 
 For a better local development experience, serve the folder with a static server, such as the VS Code Live Server extension.
 
@@ -33,7 +33,7 @@ For a better local development experience, serve the folder with a static server
 
 ```text
 .
-|-- home.html
+|-- index.html
 |-- education.html
 |-- skills.html
 |-- projects.html
