@@ -1,16 +1,16 @@
-# Portfolio Website
+﻿# Portfolio Website
 
 A responsive personal portfolio website for MD Kaif, showcasing education, skills, projects, and contact information.
 
 ## Pages
 
-- `index.html` - Home page
+- `home.html` - Home page
 - `education.html` - Education and academic background
 - `skills.html` - Technical skills
 - `projects.html` - Project showcase
-- `project-ai.html` - AI project details
-- `project-echallan.html` - E-Challan project details
-- `project-security.html` - Security project details
+- `ai.html` - AI project details
+- `echallan.html` - E-Challan project details
+- `security.html` - Security project details
 - `about.html` - About page
 - `contact.html` - Contact information
 
@@ -25,7 +25,7 @@ The site uses plain HTML, CSS, and JavaScript with no build step or external pac
 ## Run Locally
 
 1. Clone or download this repository.
-2. Open `index.html` in a browser.
+2. Open `home.html` in a browser.
 
 For a better local development experience, serve the folder with a static server, such as the VS Code Live Server extension.
 
@@ -33,11 +33,13 @@ For a better local development experience, serve the folder with a static server
 
 ```text
 .
-|-- index.html
+|-- home.html
 |-- education.html
 |-- skills.html
 |-- projects.html
-|-- project-*.html
+|-- ai.html
+|-- echallan.html
+|-- security.html
 |-- about.html
 |-- contact.html
 |-- styles.css
